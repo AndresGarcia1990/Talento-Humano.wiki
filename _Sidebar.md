@@ -5,10 +5,8 @@
 ***
 
 **Análisis**
-
-*Requerimientos
-
-*Historias de Usuario
+* Requerimientos
+* Historias de Usuario
 
 ***
 
