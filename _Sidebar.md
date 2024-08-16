@@ -7,7 +7,7 @@
 **Análisis**
 * [Requerimientos](Requerimientos)
 * [Historias de Usuario](Historias-de-Usuario)
-  *[Ideas en construcción](Historias-de-Usuario-(Ideas-en-construcción))
+  *[Ideas en construcción](Ideas-en-construcción)
 ***
 
 **Diseño UML de la solución**
