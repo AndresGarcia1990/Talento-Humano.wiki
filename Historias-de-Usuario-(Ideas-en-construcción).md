@@ -82,7 +82,7 @@ Como miembro del área de dotación,
 Quiero confirmar la entrega de recursos y actualizar el estado en la aplicación,
 Para que las demás áreas sepan que el nuevo empleado tiene los recursos necesarios.
 # 8. Área de Seguridad y Salud en el Trabajo
-Evaluación de Riesgos
+## 1.1. Evaluación de Riesgos
 Como miembro del área de seguridad y salud en el trabajo,
 Quiero realizar evaluaciones de riesgos y gestionar la seguridad del nuevo empleado,
 Para asegurarme de que trabaja en un entorno seguro.
