@@ -22,7 +22,7 @@ Permitir a los empleados de diferentes áreas crear y enviar solicitudes de pers
       Proveer una interfaz donde los solicitantes puedan ver el estado actual de sus solicitudes.
 ### **Editar Solicitud:** 
       Permitir la edición de solicitudes antes de que sean procesadas por Talento Humano.
-###** Notificaciones:** 
+### ** Notificaciones:** 
       Enviar notificaciones automáticas sobre cambios en el estado de la solicitud.
 ## 2. Departamento de Talento Humano
 ### **Recepción de Solicitudes:** 
