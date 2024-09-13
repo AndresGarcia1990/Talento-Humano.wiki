@@ -1,6 +1,6 @@
 | Código | Nombre corto | Prioridad |
 | ------ | ------------ | --------- |
-| CU01   | Crear Solicitud de Personal | Alta |
+| [CU01](CU01 Crear Solicitud de Personal)   | Crear Solicitud de Personal | Alta |
 | CU02   | Ver Estado de Solicitud | Media |
 | CU03   | Editar Solicitud | Media |
 | CU04   | Recibir Notificaciones sobre la Solicitud | Baja |
