@@ -1,4 +1,4 @@
-{| class="wikitable"
+| class="wikitable"
 ! Código
 ! Descripción
 ! Rol
@@ -158,4 +158,4 @@
 | Notificaciones: Enviar notificaciones al nuevo empleado y a las áreas correspondientes sobre el registro en nómina.
 | Área de Nómina
 | Nómina
-|}
+|
