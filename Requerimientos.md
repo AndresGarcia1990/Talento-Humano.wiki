@@ -1,8 +1,4 @@
-| class="wikitable"
-! Código
-! Descripción
-! Rol
-! Usuario Funcional
+
 |-
 | RQ-01
 | Crear Solicitud de Personal: Permitir a los empleados de diferentes áreas crear y enviar solicitudes de personal.
