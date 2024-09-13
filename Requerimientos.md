@@ -1,6 +1,3 @@
-¡Hola! Claro, te puedo ayudar a montar la información en una tabla para tu proyecto en GitHub Wiki. Aquí tienes el código en formato de tabla para la wiki:
-
-```markdown
 {| class="wikitable"
 ! Código
 ! Descripción
@@ -162,6 +159,3 @@
 | Área de Nómina
 | Nómina
 |}
-```
-
-Puedes copiar y pegar este código en tu wiki de GitHub para crear la tabla con los requerimientos. Si necesitas más ayuda o ajustes, ¡déjame saber! 😊
