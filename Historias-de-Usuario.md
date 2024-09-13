@@ -5,8 +5,8 @@
 | [CU03](CU03-Editar-Solicitud)   | Editar Solicitud | Media |
 | [CU04](CU04-Recibir-Notificaciones-sobre-la-Solicitud)   | Recibir Notificaciones sobre la Solicitud | Baja |
 | [CU05](CU05-Recepción-de-Solicitudes-(Talento-Humano))   | Recepción de Solicitudes (Talento Humano) | Alta |
-| [CU06](CU06-Evaluación de Solicitudes (Talento Humano))   | Evaluación de Solicitudes (Talento Humano) | Alta |
-| [CU07](CU07-Actualización de Estado a “Seleccionado” (Talento Humano))   | Actualización de Estado a “Seleccionado” (Talento Humano) | Media |
+| [CU06](CU06-Evaluación-de-Solicitudes-(Talento-Humano))   | Evaluación de Solicitudes (Talento Humano) | Alta |
+| [CU07](CU07-Actualización-de-Estado-a-“Seleccionado”-(Talento Humano))   | Actualización de Estado a “Seleccionado” (Talento Humano) | Media |
 | [CU08](CU08-Gestión-de-Información-del-Candidato-(Talento-Humano))   | Gestión de Información del Candidato (Talento Humano) | Media |
 | [CU09](CU09-Recepción-de-Candidatos-Seleccionados-(Contratación))   | Recepción de Candidatos Seleccionados (Contratación) | Alta |
 | [CU10](CU10-Proceso-de-Contratación-(Contratación))   | Proceso de Contratación (Contratación) | Alta |
