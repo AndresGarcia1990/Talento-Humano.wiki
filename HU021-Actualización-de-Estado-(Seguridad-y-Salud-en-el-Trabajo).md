@@ -1,4 +1,4 @@
-### CU21 Actualización de Estado (Seguridad y Salud en el Trabajo)
+### HU021 Actualización de Estado (Seguridad y Salud en el Trabajo)
 
 | Campo | Información |
 | -- | -- |
