@@ -1,4 +1,4 @@
-### CU13 Actualización de Estado (Administración)
+### HU013 Actualización de Estado (Administración)
 
 | Campo | Información |
 | -- | -- |
