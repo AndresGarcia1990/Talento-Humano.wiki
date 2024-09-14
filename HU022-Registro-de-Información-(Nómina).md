@@ -1,4 +1,4 @@
-### CU22 Registro de Información (Nómina)
+### HU022 Registro de Información (Nómina)
 
 | Campo | Información |
 | -- | -- |
