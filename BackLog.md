@@ -15,7 +15,7 @@
 | [HU013](HU013-Actualización-de-Estado-(Administración))   | Actualización de Estado (Administración) | Media |
 | [HU014](HU014-Planificación-de-Inducción-(Formación-y-Desarrollo))   | Planificación de Inducción (Formación y Desarrollo) | Alta |
 | [HU015](HU015-Actualización-de-Estado-(Formación-y-Desarrollo))   | Actualización de Estado (Formación y Desarrollo) | Media |
-| [HU016](HU016-Configuración-de-Accesos-(TIC))   | Configuración de Accesos (TIC) | **Alta** |
+| [**HU016**](HU016-Configuración-de-Accesos-(TIC))   | **Configuración de Accesos (TIC)** | **Alta** |
 | [HU017](HU017-Actualización-de-Estado-(TIC))   | Actualización de Estado (TIC) | Media |
 | [HU018](HU018-Asignación-de-Recursos-(Dotación))   | Asignación de Recursos (Dotación) | Alta |
 | [HU019](HU019-Actualización-de-Estado-(Dotación))   | Actualización de Estado (Dotación) | Media |
