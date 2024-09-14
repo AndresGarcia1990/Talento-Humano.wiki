@@ -1,4 +1,4 @@
-### CU23 Actualización de Estado (Nómina)
+### HU023 Actualización de Estado (Nómina)
 
 | Campo | Información |
 | -- | -- |
