@@ -1,4 +1,4 @@
-### CU08 Gestión de Información del Candidato (Talento Humano)
+### HU008 Gestión de Información del Candidato (Talento Humano)
 
 | Campo | Información |
 | -- | -- |
