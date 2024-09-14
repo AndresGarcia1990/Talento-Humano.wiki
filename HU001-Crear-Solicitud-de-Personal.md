@@ -1,4 +1,4 @@
-### CU01 Crear Solicitud de Personal
+### HU001 Crear Solicitud de Personal
 
 | Campo | Información |
 | -- | -- |
