@@ -1,4 +1,4 @@
-### CU14 Planificación de Inducción (Formación y Desarrollo)
+### HU014 Planificación de Inducción (Formación y Desarrollo)
 
 | Campo | Información |
 | -- | -- |
