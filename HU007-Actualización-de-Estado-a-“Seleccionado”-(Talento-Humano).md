@@ -1,4 +1,4 @@
-### CU07 Actualización de Estado a “Seleccionado” (Talento Humano)
+### HU007 Actualización de Estado a “Seleccionado” (Talento Humano)
 
 | Campo | Información |
 | -- | -- |
