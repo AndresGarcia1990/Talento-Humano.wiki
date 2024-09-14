@@ -1,4 +1,4 @@
-### CU02 Ver Estado de Solicitud
+### HU002 Ver Estado de Solicitud
 
 | Campo | Información |
 | -- | -- |
