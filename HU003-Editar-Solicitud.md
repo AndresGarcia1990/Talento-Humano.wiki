@@ -1,4 +1,4 @@
-### CU03 Editar Solicitud
+### HU003 Editar Solicitud
 
 | Campo | Información |
 | -- | -- |
