@@ -1,8 +1,8 @@
 | Código | Nombre corto | Complejidad | Sprint 1 | Sprint 2 | Sprint 3 |
 | ------ | ------------ | --------- | --------- | --------- | --------- |
-| [HU001](HU001-Crear-Solicitud-de-Personal) | Crear Solicitud de Personal | L | 15 | 0 | 0 |
-| [HU002](HU002-Ver-Estado-de-Solicitud) | Ver Estado de Solicitud | M | 0 | 0 | 0 |
-| [HU003](HU003-Editar-Solicitud)   | Editar Solicitud | M | 0 | 0 | 0 |
+| [HU001](HU001-Crear-Solicitud-de-Personal) | Crear Solicitud de Personal | L | 24 | 0 | 0 |
+| [HU002](HU002-Ver-Estado-de-Solicitud) | Ver Estado de Solicitud | M | 15 | 0 | 0 |
+| [HU003](HU003-Editar-Solicitud)   | Editar Solicitud | M | 16 | 0 | 0 |
 | [HU004](HU004-Recibir-Notificaciones-sobre-la-Solicitud)   | Recibir Notificaciones sobre la Solicitud | S | 0 | 0 | 0 |
 | [HU005](HU005-Recepción-de-Solicitudes-(Talento-Humano))   | Recepción de Solicitudes (Talento Humano) | L | 0 | 0 | 0 |
 | [HU006](HU006-Evaluación-de-Solicitudes-(Talento-Humano))   | Evaluación de Solicitudes (Talento Humano) | L | 0 | 0 | 0 |
@@ -15,7 +15,7 @@
 | [HU013](HU013-Actualización-de-Estado-(Administración))   | Actualización de Estado (Administración) | M | 0 | 0 | 0 |
 | [HU014](HU014-Planificación-de-Inducción-(Formación-y-Desarrollo))   | Planificación de Inducción (Formación y Desarrollo) | L | 0 | 0 | 0 |
 | [HU015](HU015-Actualización-de-Estado-(Formación-y-Desarrollo))   | Actualización de Estado (Formación y Desarrollo) | M | 0 | 0 | 0 |
-| [**HU016**](HU016-Configuración-de-Accesos-(TIC))   | **Configuración de Accesos (TIC)** | **L** | 15 | 0 | 0 |
+| [**HU016**](HU016-Configuración-de-Accesos-(TIC))   | **Configuración de Accesos (TIC)** | **L** | 24 | 0 | 0 |
 | [HU017](HU017-Actualización-de-Estado-(TIC))   | Actualización de Estado (TIC) | M | 0 | 0 | 0 |
 | [HU018](HU018-Asignación-de-Recursos-(Dotación))   | Asignación de Recursos (Dotación) | L | 0 | 0 | 0 |
 | [HU019](HU019-Actualización-de-Estado-(Dotación))   | Actualización de Estado (Dotación) | M | 0 | 0 | 0 |
