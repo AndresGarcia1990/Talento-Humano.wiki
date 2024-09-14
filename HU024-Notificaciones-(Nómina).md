@@ -1,4 +1,4 @@
-### CU24 Notificaciones (Nómina)
+### HU024 Notificaciones (Nómina)
 
 | Campo | Información |
 | -- | -- |
