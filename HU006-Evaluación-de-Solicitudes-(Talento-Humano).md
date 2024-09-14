@@ -1,4 +1,4 @@
-### CU06 Evaluación de Solicitudes (Talento Humano)
+### HU006 Evaluación de Solicitudes (Talento Humano)
 
 | Campo | Información |
 | -- | -- |
