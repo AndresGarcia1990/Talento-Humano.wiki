@@ -4,7 +4,7 @@
 | -- | -- |
 | **Autor:** | @TIC - 13/09/2024 |
 | **Nombre:** | Configuración de Accesos | 
-| **Descripción:** | Como miembro del área de TIC, quiero configurar los accesos a sistemas y herramientas necesarias para el nuevo empleado, para que pueda empezar a trabajar sin problemas. |
+| **Descripción:** | Como miembro del área de TIC, quiero configurar los accesos a los diferentes sistemas y herramientas necesarias para el nuevo empleado, para que pueda empezar a trabajar y actualizar el estado de mi gestión como tic. |
 | **Datos entrada:** | Información del nuevo empleado, sistemas y herramientas requeridas |
 | **Datos salida:** | Accesos configurados |
 | **Actor:** | Miembro del área de TIC |
