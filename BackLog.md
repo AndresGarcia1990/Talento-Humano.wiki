@@ -1,6 +1,6 @@
 | Código | Nombre corto | Complejidad | Sprint 1 | Sprint 2 | Sprint 3 |
 | ------ | ------------ | --------- | --------- | --------- | --------- |
-| [HU001](HU001-Crear-Solicitud-de-Personal) | Crear Solicitud de Personal | L | t | t | t |
+| [HU001](HU001-Crear-Solicitud-de-Personal) | Crear Solicitud de Personal | L | 15 | t | t |
 | [HU002](HU002-Ver-Estado-de-Solicitud) | Ver Estado de Solicitud | M | t | t | t |
 | [HU003](HU003-Editar-Solicitud)   | Editar Solicitud | M | t | t | t |
 | [HU004](HU004-Recibir-Notificaciones-sobre-la-Solicitud)   | Recibir Notificaciones sobre la Solicitud | S | t | t | t |
@@ -15,7 +15,7 @@
 | [HU013](HU013-Actualización-de-Estado-(Administración))   | Actualización de Estado (Administración) | M | t | t | t |
 | [HU014](HU014-Planificación-de-Inducción-(Formación-y-Desarrollo))   | Planificación de Inducción (Formación y Desarrollo) | L | t | t | t |
 | [HU015](HU015-Actualización-de-Estado-(Formación-y-Desarrollo))   | Actualización de Estado (Formación y Desarrollo) | M | t | t | t |
-| [**HU016**](HU016-Configuración-de-Accesos-(TIC))   | **Configuración de Accesos (TIC)** | **L** | t | t | t |
+| [**HU016**](HU016-Configuración-de-Accesos-(TIC))   | **Configuración de Accesos (TIC)** | **L** | 15 | 0 | 0 |
 | [HU017](HU017-Actualización-de-Estado-(TIC))   | Actualización de Estado (TIC) | M | t | t | t |
 | [HU018](HU018-Asignación-de-Recursos-(Dotación))   | Asignación de Recursos (Dotación) | L | t | t | t |
 | [HU019](HU019-Actualización-de-Estado-(Dotación))   | Actualización de Estado (Dotación) | M | t | t | t |
