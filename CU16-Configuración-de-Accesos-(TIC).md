@@ -1,4 +1,4 @@
-### HU016 Configuración de Accesos (TIC)
+### CU16 Configuración de Accesos (TIC)
 
 | Campo | Información |
 | -- | -- |
