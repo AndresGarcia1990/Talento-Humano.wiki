@@ -1,4 +1,4 @@
-### HU018 Asignación de Recursos (Dotación)
+### CU18 Asignación de Recursos (Dotación)
 
 | Campo | Información |
 | -- | -- |
