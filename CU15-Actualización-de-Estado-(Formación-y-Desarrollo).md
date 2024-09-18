@@ -1,4 +1,4 @@
-### HU015 Actualización de Estado (Formación y Desarrollo)
+### CU15 Actualización de Estado (Formación y Desarrollo)
 
 | Campo | Información |
 | -- | -- |
