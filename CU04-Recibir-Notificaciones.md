@@ -1,4 +1,4 @@
-### HU004 Recibir Notificaciones
+### CU04 Recibir Notificaciones
 
 | Campo | Información |
 | -- | -- |
