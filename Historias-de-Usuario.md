@@ -1,25 +1,25 @@
-| 	Código	 | 	Nombre corto	 | 	Complejidad	 | 	Tiempo	 | 	Sprint 1	 | 	Sprint 2	 | 	Sprint 3	 | 	Sprint 4	 | 	Sprint 5	 | 	Sprint 6	 |
+| 	Código	 | 	Nombre corto	 | 	Complejidad	 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 	HU001	 | 	Crear Solicitud de Personal	 | 	L	 | 	24	 | 	X	 | 	_	 | 	_	 | 	_	 | 	_	 | 	_	 |
-| 	HU002	 | 	Ver Estado de Solicitud	 | 	M	 | 	15	 | 	X	 | 	_	 | 	_	 | 	_	 | 	_	 | 	_	 |
-| 	HU003	 | 	Editar Solicitud	 | 	M	 | 	16	 | 	X	 | 	_	 | 	_	 | 	_	 | 	_	 | 	_	 |
-| 	HU004	 | 	Recibir Notificaciones sobre la Solicitud	 | 	S	 | 	8	 | 	X	 | 	_	 | 	_	 | 	_	 | 	_	 | 	_	 |
-| 	HU005	 | 	Recepción de Solicitudes (Talento Humano)	 | 	L	 | 	15	 | 	_	 | 	X	 | 	_	 | 	_	 | 	_	 | 	_	 |
-| 	HU006	 | 	Evaluación de Solicitudes (Talento Humano)	 | 	L	 | 	15	 | 	_	 | 	X	 | 	_	 | 	_	 | 	_	 | 	_	 |
-| 	HU007	 | 	Actualización de Estado a “Seleccionado” (Talento Humano)	 | 	M	 | 	10	 | 	_	 | 	X	 | 	_	 | 	_	 | 	_	 | 	_	 |
-| 	HU008	 | 	Gestión de Información del Candidato (Talento Humano)	 | 	M	 | 	10	 | 	_	 | 	X	 | 	_	 | 	_	 | 	_	 | 	_	 |
-| 	HU009	 | 	Recepción de Candidatos Seleccionados (Contratación)	 | 	L	 | 	12	 | 	_	 | 	_	 | 	X	 | 	_	 | 	_	 | 	_	 |
-| 	HU010	 | 	Proceso de Contratación (Contratación)	 | 	L	 | 	12	 | 	_	 | 	_	 | 	X	 | 	_	 | 	_	 | 	_	 |
-| 	HU011	 | 	Actualización de Estado a “Contratado” (Contratación)	 | 	B	 | 	8	 | 	_	 | 	_	 | 	X	 | 	_	 | 	_	 | 	_	 |
-| 	HU012	 | 	Gestión de Documentación (Administración)	 | 	L	 | 	15	 | 	_	 | 	_	 | 	X	 | 	_	 | 	_	 | 	_	 |
-| 	HU013	 | 	Actualización de Estado (Administración)	 | 	M	 | 	10	 | 	_	 | 	_	 | 	_	 | 	X	 | 	_	 | 	_	 |
-| 	HU014	 | 	Planificación de Inducción (Formación y Desarrollo)	 | 	L	 | 	15	 | 	_	 | 	_	 | 	_	 | 	X	 | 	_	 | 	_	 |
-| 	HU015	 | 	Actualización de Estado (Formación y Desarrollo)	 | 	M	 | 	10	 | 	_	 | 	_	 | 	_	 | 	X	 | 	_	 | 	_	 |
-| 	HU016	 | 	Configuración de Accesos (TIC)	 | 	L	 | 	24	 | 	_	 | 	_	 | 	_	 | 	X	 | 	_	 | 	_	 |
-| 	HU017	 | 	Actualización de Estado (TIC)	 | 	M	 | 	10	 | 	_	 | 	_	 | 	_	 | 	_	 | 	X	 | 	_	 |
-| 	HU018	 | 	Asignación de Recursos (Dotación)	 | 	L	 | 	15	 | 	_	 | 	_	 | 	_	 | 	_	 | 	X	 | 	_	 |
-| 	HU019	 | 	Actualización de Estado (Dotación)	 | 	M	 | 	10	 | 	_	 | 	_	 | 	_	 | 	_	 | 	X	 | 	_	 |
-| 	HU020	 | 	Evaluación de Riesgos (Seguridad y Salud en el Trabajo)	 | 	L	 | 	15	 | 	_	 | 	_	 | 	_	 | 	_	 | 	X	 | 	_	 |
-| 	HU021	 | 	Actualización de Estado (Seguridad y Salud en el Trabajo)	 | 	M	 | 	10	 | 	_	 | 	_	 | 	_	 | 	_	 | 	_	 | 	X	 |
-| 	HU022	 | 	Registro de Información (Nómina)	 | 	L	 | 	15	 | 	_	 | 	_	 | 	_	 | 	_	 | 	_	 | 	X	 |
-| 	HU023	 | 	Actualización de Estado (Nómina)	 | 	M	 | 	10	 | 	_	 | 	_	 | 	_	 | 	_	 | 	_	 | 	X	 |
+| 	HU001	 | 	Crear Solicitud de Personal	 | 	L	 |
+| 	HU002	 | 	Ver Estado de Solicitud	 | 	M	 |
+| 	HU003	 | 	Editar Solicitud	 | 	M	 |
+| 	HU004	 | 	Recibir Notificaciones sobre la Solicitud	 | 	S	 |
+| 	HU005	 | 	Recepción de Solicitudes (Talento Humano)	 | 	L	 |
+| 	HU006	 | 	Evaluación de Solicitudes (Talento Humano)	 | 	L	 |
+| 	HU007	 | 	Actualización de Estado a “Seleccionado” (Talento Humano)	 | 	M	 |
+| 	HU008	 | 	Gestión de Información del Candidato (Talento Humano)	 | 	M	 |
+| 	HU009	 | 	Recepción de Candidatos Seleccionados (Contratación)	 | 	L	 |
+| 	HU010	 | 	Proceso de Contratación (Contratación)	 | 	L	 |
+| 	HU011	 | 	Actualización de Estado a “Contratado” (Contratación)	 | 	B	 |
+| 	HU012	 | 	Gestión de Documentación (Administración)	 | 	L	 |
+| 	HU013	 | 	Actualización de Estado (Administración)	 | 	M	 |
+| 	HU014	 | 	Planificación de Inducción (Formación y Desarrollo)	 | 	L	 |
+| 	HU015	 | 	Actualización de Estado (Formación y Desarrollo)	 | 	M	 |
+| 	HU016	 | 	Configuración de Accesos (TIC)	 | 	L	 |
+| 	HU017	 | 	Actualización de Estado (TIC)	 | 	M	 |
+| 	HU018	 | 	Asignación de Recursos (Dotación)	 | 	L	 |
+| 	HU019	 | 	Actualización de Estado (Dotación)	 | 	M	 |
+| 	HU020	 | 	Evaluación de Riesgos (Seguridad y Salud en el Trabajo)	 | 	L	 |
+| 	HU021	 | 	Actualización de Estado (Seguridad y Salud en el Trabajo)	 | 	M	 |
+| 	HU022	 | 	Registro de Información (Nómina)	 | 	L	 |
+| 	HU023	 | 	Actualización de Estado (Nómina)	 | 	M	 |
