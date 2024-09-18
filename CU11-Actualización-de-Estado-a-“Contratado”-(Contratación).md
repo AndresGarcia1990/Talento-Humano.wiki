@@ -1,4 +1,4 @@
-### HU011 Actualización de Estado a “Contratado” (Contratación)
+### CU11 Actualización de Estado a “Contratado” (Contratación)
 
 | Campo | Información |
 | -- | -- |
