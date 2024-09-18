@@ -1,4 +1,4 @@
-### HU005 Recepción de Solicitudes (Talento Humano)
+### CU05 Recepción de Solicitudes (Talento Humano)
 
 | Campo | Información |
 | -- | -- |
