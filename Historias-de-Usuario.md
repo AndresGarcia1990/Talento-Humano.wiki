@@ -1,5 +1,5 @@
 | 	Código	 | 	Nombre corto	 | 	Complejidad	 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- |
 | 	HU001	 | 	Crear Solicitud de Personal	 | 	L	 |
 | 	HU002	 | 	Ver Estado de Solicitud	 | 	M	 |
 | 	HU003	 | 	Editar Solicitud	 | 	M	 |
