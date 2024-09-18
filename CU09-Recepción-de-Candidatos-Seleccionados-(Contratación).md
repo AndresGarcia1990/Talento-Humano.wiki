@@ -1,4 +1,4 @@
-### HU009 Recepción de Candidatos Seleccionados (Contratación)
+### CU09 Recepción de Candidatos Seleccionados (Contratación)
 
 | Campo | Información |
 | -- | -- |
