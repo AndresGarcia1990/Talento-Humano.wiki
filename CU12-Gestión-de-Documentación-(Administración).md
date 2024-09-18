@@ -1,4 +1,4 @@
-### HU012 Gestión de Documentación (Administración)
+### CU12 Gestión de Documentación (Administración)
 
 | Campo | Información |
 | -- | -- |
