@@ -1,4 +1,4 @@
-### HU010 Proceso de Contratación (Contratación)
+### CU10 Proceso de Contratación (Contratación)
 
 | Campo | Información |
 | -- | -- |
