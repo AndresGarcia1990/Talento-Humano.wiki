@@ -1,4 +1,4 @@
-### HU019 Actualización de Estado (Dotación)
+### CU19 Actualización de Estado (Dotación)
 
 | Campo | Información |
 | -- | -- |
