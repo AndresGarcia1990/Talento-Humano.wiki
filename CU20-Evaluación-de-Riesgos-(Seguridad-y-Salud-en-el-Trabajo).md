@@ -1,4 +1,4 @@
-### HU020 Evaluación de Riesgos (Seguridad y Salud en el Trabajo)
+### CU20 Evaluación de Riesgos (Seguridad y Salud en el Trabajo)
 
 | Campo | Información |
 | -- | -- |
