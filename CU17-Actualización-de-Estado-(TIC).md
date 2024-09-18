@@ -1,4 +1,4 @@
-### HU017 Actualización de Estado (TIC)
+### CU17 Actualización de Estado (TIC)
 
 | Campo | Información |
 | -- | -- |
