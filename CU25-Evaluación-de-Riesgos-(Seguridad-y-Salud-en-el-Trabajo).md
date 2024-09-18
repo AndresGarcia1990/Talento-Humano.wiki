@@ -1,4 +1,4 @@
-### HU025 Evaluación de Riesgos (Seguridad y Salud en el Trabajo)
+### CU25 Evaluación de Riesgos (Seguridad y Salud en el Trabajo)
 
 | Campo | Información |
 | -- | -- |
