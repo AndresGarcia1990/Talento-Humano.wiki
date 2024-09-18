@@ -22,7 +22,3 @@
 | Estimable | << Comentario >> | @usuario | << Si/No >> |
 | Pequeña | << Comentario >> | @usuario | << Si/No >> |
 | Comprobable | << Comentario >> | @usuario | << Si/No >> |
-
-<!--EndFragment-->
-</body>
-</html>
