@@ -15,7 +15,7 @@
 | 	[HU013](HU013)	 | 	Actualización de Estado (Administración)	 | 	M	 | 	10	 | 	_	 | 	_	 | 	_	 | 	X	 | 	_	 | 	_	 |
 | 	[HU014](HU014)	 | 	Planificación de Inducción (Formación y Desarrollo)	 | 	L	 | 	15	 | 	_	 | 	_	 | 	_	 | 	X	 | 	_	 | 	_	 |
 | 	[HU015](HU015)	 | 	Actualización de Estado (Formación y Desarrollo)	 | 	M	 | 	10	 | 	_	 | 	_	 | 	_	 | 	X	 | 	_	 | 	_	 |
-| 	[HU016](HU016)	 | 	Configuración de Accesos (TIC)	 | 	L	 | 	24	 | 	_	 | 	_	 | 	_	 | 	X	 | 	_	 | 	_	 |
+| 	[HU016](HU016)	 | 	Configuración de Accesos (TIC)	 | 	L	 | 	15	 | 	_	 | 	_	 | 	_	 | 	X	 | 	_	 | 	_	 |
 | 	[HU017](HU017)	 | 	Actualización de Estado (TIC)	 | 	M	 | 	10	 | 	_	 | 	_	 | 	_	 | 	_	 | 	X	 | 	_	 |
 | 	[HU018](HU018)	 | 	Asignación de Recursos (Dotación)	 | 	L	 | 	15	 | 	_	 | 	_	 | 	_	 | 	_	 | 	X	 | 	_	 |
 | 	[HU019](HU019)	 | 	Actualización de Estado (Dotación)	 | 	M	 | 	10	 | 	_	 | 	_	 | 	_	 | 	_	 | 	X	 | 	_	 |
