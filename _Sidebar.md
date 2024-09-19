@@ -11,6 +11,10 @@
  
 ***
 
+* Diagrama de despliegue
+* Diagrama de componente
+
+
 **Diseño UML de la solución**
 * Diseño UML de la solución
 
