@@ -8,7 +8,7 @@
 * [Requerimientos](Requerimientos)
 * [Historias de Usuario](Historias-de-Usuario)
 * [BackLog](BackLog)
-  * [Ideas en construcción](Ideas-en-construcción)
+ 
 ***
 
 **Diseño UML de la solución**
