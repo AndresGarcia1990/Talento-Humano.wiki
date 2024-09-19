@@ -1,6 +1,6 @@
 | 	Código	 | 	Nombre corto	 | 	Complejidad	 | 	Tiempo	 | 	Sprint 1	 | 	Sprint 2	 | 	Sprint 3	 | 	Sprint 4	 | 	Sprint 5	 | 	Sprint 6	 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-**| 	[HU001](HU001)	 | 	Crear Solicitud de Personal	 | 	L	 | 	24	 | 	X	 | 	_	 | 	_	 | 	_	 | 	_	 | 	_	 |**
+| 	[**HU001**](HU001)	 | 	**Crear Solicitud de Personal**	 | 	L	 | 	24	 | 	X	 | 	_	 | 	_	 | 	_	 | 	_	 | 	_	 |**
 | 	[HU002](HU002)	 | 	Ver Estado de Solicitud	 | 	M	 | 	15	 | 	X	 | 	_	 | 	_	 | 	_	 | 	_	 | 	_	 |
 | 	[HU003](HU003)	 | 	Editar Solicitud	 | 	M	 | 	16	 | 	X	 | 	_	 | 	_	 | 	_	 | 	_	 | 	_	 |
 | 	[HU004](HU004)	 | 	Recibir Notificaciones sobre la Solicitud	 | 	S	 | 	8	 | 	X	 | 	_	 | 	_	 | 	_	 | 	_	 | 	_	 |
